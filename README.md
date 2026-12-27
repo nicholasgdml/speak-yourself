@@ -31,7 +31,3 @@ Uma pessoa pode contratar aulas para outra. Se a escola mantiver apenas um nome 
 | E-mail | Integração com Gmail via OAuth para o fluxo de recibos |
 
 Este repositório apresenta o produto. O código-fonte, os documentos e os dados da escola permanecem privados.
-
----
-
-[Nicholas Leal](https://github.com/nicholasgdml) · [Orbia](https://github.com/nicholasgdml/orbia) · [Dev Studio](https://github.com/nicholasgdml/dev-studio)
