@@ -2,9 +2,25 @@
 
 **Como organizar uma escola online quando quem dá aula também cuida da administração?** Desenvolvi o sistema para reunir matrícula, agenda, frequência e mensalidades em um só lugar.
 
-![Matrícula, agendamento de aula individual e registro de frequência](fluxo.svg)
+*Capturas da versão de demonstração de novembro de 2026. Todos os nomes, horários e valores são fictícios.*
 
-*Diagramas de funcionamento com papéis genéricos. Nenhum cadastro da escola é exibido.*
+![Gestão mensal da escola com matrículas, recebimentos e horários por professora](gestao.png)
+
+<details>
+<summary>Ver a gestão no celular</summary>
+
+<img src="gestao-mobile.png" width="275" alt="Gestão mensal no celular com os indicadores em duas colunas">
+
+</details>
+
+<details>
+<summary>Ver a agenda do dia e as pendências da administração</summary>
+
+![Início com aulas de demonstração e atalhos para as pendências](inicio.png)
+
+</details>
+
+![Matrícula, agendamento de aula individual e registro de frequência](fluxo.svg)
 
 ## Uma aula na rotina da escola
 
